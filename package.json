@@ -1,0 +1,23 @@
+{
+  "name": "kuhu-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KUHU private society ecosystem — public site, member portal, admin command center, payments, community and commerce.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "seed": "node src/db/seed.ts",
+    "reset": "node src/db/reset.ts",
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "host": "powershell -NoProfile -ExecutionPolicy Bypass -File host-public.ps1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
